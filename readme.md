@@ -12,21 +12,27 @@
 
 ---
 
-## 2.科学上网
+## 2. 科学上网
 
-![屏幕截图 2026-05-17 161847](readme.assets/屏幕截图 2026-05-17 161847.png)
+成功访问 Google 页面截图：
 
-![屏幕截图 2026-05-17 161931](readme.assets/屏幕截图 2026-05-17 161931.png)
+![Google访问截图](readme.assets/vpn_google.png)
 
----
+成功访问 YouTube 页面截图：
 
-## 3.AI工具的使用
-
-![屏幕截图 2026-05-17 162638](readme.assets/屏幕截图 2026-05-17 162638.png)
-
-![屏幕截图 2026-05-17 163229](readme.assets/屏幕截图 2026-05-17 163229.png)
+![YouTube访问截图](readme.assets/vpn_youtube.png)
 
 ---
+
+## 3. AI工具的使用
+
+使用 AI 工具辅助学习和编程的截图如下：
+
+![AI工具使用截图1](readme.assets/ai_01.png)
+
+![AI工具使用截图2](readme.assets/ai_02.png)
+
+
 
 ## 4.Git使用记录
 
