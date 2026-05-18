@@ -173,6 +173,8 @@ git push -u origin master
 
 至此，完成了本次考核中的 Git / GitHub 版本管理流程
 
+![git](readme.assets/git.png)
+
 ---
 
 ## 5. CV 任务思路
